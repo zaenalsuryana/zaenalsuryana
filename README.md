@@ -5,7 +5,7 @@
 
 <!-- KARTU INFORMASI UTAMA -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=580&lines=%3E+Building+scalable+backend+with+NestJS+%26+Laravel;%3E+Exploring+Python+%26+Data+Science;%3E+Developing+Jaya+Mandiri+Part+System" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=%3E+Building+scalable+backend+with+NestJS+%26+Laravel;%3E+Exploring+Python+%26+Data+Science;%3E+Built+Jaya+Mandiri+Part+POS+%26+Inventory" alt="Typing SVG" />
 </div>
 
 <br>
@@ -41,7 +41,7 @@
     </td>
     <td width="50%" valign="top">
       <b>💡 Philosophy:</b> Write clean, maintainable, and data-driven code.<br>
-      <b>🚀 Current Project:</b> Developing Jaya Mandiri Part & Backend Services.<br>
+      <b>🚀 Highlight Build:</b> Jaya Mandiri Part POS & Inventory (Laravel 11 & Filament v3).<br>
       <b>💬 Ask me about:</b> SDLC, Agile, API Design & Database Modeling.<br>
       <b>☕ Fun fact:</b> Big fan of fantasy novel lore and cozy coffee breaks!
     </td>
@@ -138,11 +138,14 @@
   <h2>🚀 <b>Featured Projects</b></h2>
   <p><i>Kumpulan proyek saya di ranah Backend Development & Sistem Informasi</i></p>
   <br>
-  <a href="https://github.com/zaenalsuryana/Task-2026-06-nestjs-be">
-    <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=zaenalsuryana&repo=Task-2026-06-nestjs-be&theme=vue-dark&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=a3a3a3&hide_border=true&border_radius=15" width="48%" />
+  <a href="https://github.com/zaenalsuryana/jaya-mandiri-part">
+    <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=zaenalsuryana&repo=jaya-mandiri-part&theme=vue-dark&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=a3a3a3&hide_border=true&border_radius=15" width="48%" />
   </a>
   <a href="https://github.com/zaenalsuryana/Task-2026-07-user-management-be">
     <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=zaenalsuryana&repo=Task-2026-07-user-management-be&theme=vue-dark&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=a3a3a3&hide_border=true&border_radius=15" width="48%" />
+  </a>
+  <a href="https://github.com/zaenalsuryana/Task-2026-06-nestjs-be">
+    <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/pin/?username=zaenalsuryana&repo=Task-2026-06-nestjs-be&theme=vue-dark&bg_color=0D1117&title_color=38BDF8&icon_color=38BDF8&text_color=a3a3a3&hide_border=true&border_radius=15" width="48%" />
   </a>
 </div>
 
@@ -166,5 +169,5 @@
 <div align="center">
   <br>
   <img src="https://komarev.com/ghpvc/?username=zaenalsuryana&label=Profile%20Visitors&color=38BDF8&style=flat-square" alt="Views" />
-  <p><sub>✨ Last synced: 2026-11-20 22:18 WIB | Clean Architecture & Backend Focus</sub></p>
+  <p><sub>✨ Last synced: 2026-12-14 21:55 WIB | Clean Architecture & Backend Focus</sub></p>
 </div>
